@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on AI-powered projects and improving my web development skills<br><br>👯 I'm looking to collaborate on beginner-friendly Web Development, JavaScript, and AI/ML projects<br><br>🤝 I'm looking for help with Machine Learning, Open Source, and building real-world projects<br><br>🌱 I'm currently learning JavaScript, Git & GitHub, Web Development, and AI/ML<br><br>
+🔭 I'm currently working on AI-powered projects and improving my web development skills<br><br>👯 I'm looking to collaborate on beginner-friendly Web Development, JavaScript, and AI/ML projects<br><br>🤝 I'm looking for help with Machine Learning, Open Source, and building real-world projects<br><br>🌱 I'm currently learning JavaScript, Web Development, and AI/ML<br><br>
 
 
 ## 🌐 Socials:
